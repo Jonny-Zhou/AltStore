@@ -3,7 +3,6 @@
 > AltStore 是面向非越狱 iOS 设备的第三方应用商店。
 
 > **Jonny 维护说明**：本仓为 [Jonny-Zhou](https://github.com/Jonny-Zhou) 维护的 AltStore 仓库（已脱离 fork 网络的独立仓）。中文说明由 Jonny-Zhou 整理翻译；项目原作者为 Riley Testut，上游仓库 [altstoreio/AltStore](https://github.com/altstoreio/AltStore)，许可证文件与版权声明保持原样。
-> - Jonny's Apps 合并源：`https://raw.githubusercontent.com/Jonny-Zhou/Source/release/apps.json`
 > - 分支说明：`marketplace` 为 AltStore PAL 本体，`classic` 为 AltStore Classic（含 Remote AltServer）。
 
 [![Swift Version](https://img.shields.io/badge/swift-5.0-orange.svg)](https://swift.org/)
